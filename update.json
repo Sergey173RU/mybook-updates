@@ -1,6 +1,6 @@
 {
-  "appVersionCode": 5,
-  "versionName": "2.0",
+  "appVersionCode": 1,
+  "versionName": "1.0",
   "apkUrl": "https://github.com",
-  "message": "Добавлены новые гимны и улучшена работа приложения"
+  "message": "Базовая версия сборника духовных песен"
 }
