@@ -1,6 +1,6 @@
 {
-  "appVersionCode": 1,
-  "versionName": "1.0",
+  "appVersionCode": 2,
+  "versionName": "2.0",
   "apkUrl": "https://github.com",
-  "message": "Базовая версия сборника духовных песен"
+  "message": "Добавлен плеер напевов песен, тюнер с камертоном E4 и поиск по словосочетаниям"
 }
