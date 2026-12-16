@@ -1,6 +1,7 @@
 {
   "appVersionCode": 2,
   "versionName": "2.0",
-  "apkUrl": "https://github.com/Sergey173RU/mybook-updates/releases/download/v2.0/Sbornik_nashego_bratstva_v2.0.apk",
-  "message": "Добавлен плеер напевов песен, тюнер с камертоном E4 и поиск по словосочетаниям"
+  "apkUrl": "https://github.com",
+  "message": "Добавлен плеер напевов песен, тюнер с камертоном E4 и поиск по словосочетаниям",
+  "audioNews": "Добавлены напевы песен № 21–30"
 }
