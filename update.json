@@ -1,6 +1,6 @@
 {
-  "appVersionCode": 2,
-  "versionName": "2.0",
+  "appVersionCode": 3,
+  "versionName": "2.1",
   "apkUrl": "https://github.com",
   "message": "Добавлен плеер напевов песен, тюнер с камертоном E4 и поиск по словосочетаниям",
   "audioNews": "Добавлены напевы песен № 21–30"
