@@ -1,7 +1,6 @@
 {
-  "appVersionCode": 5,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/Sergey173RU/mybook-updates/releases/download/v2.3/Sbornik_nashego_bratstva_v2.3.apk",
-  "message": "Проверка обновления по воздуху до версии 2.3",
-  "audioNews": "Добавлены напевы песен № 21–30"
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com",
+  "changelog": "Первый официальный релиз v1.0:\n• 1565 гимнов с аккордами и поиском по фразам\n• 3 тома нотного сборника с масштабированием двумя пальцами\n• Текстурные темы (Папирус, Сепия, Изумруд) и 7 шрифтов\n• Проигрыватель аккордов, камертон и напевы"
 }
