@@ -1,7 +1,7 @@
 {
   "appVersionCode": 2,
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/Sergey173RU/mybook-updates/releases/download/v1.0/Sbornik_nashego_bratstva_v1.0.apk",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/Sergey173RU/mybook-updates/releases/download/v1.1/Sbornik_nashego_bratstva_v1.1.apk",
   "message": "Что нового в версии 1.1:\n• Точная привязка аккордов в скобках [Dm] к буквам\n• Умный каподастр («Капо») и расширенный тюнер (6, 7, 12 струн, Бас, Скрипка)\n• Удобная панель быстрого ввода аккордов в редакторе\n• Добавлены напевы №1-30\n• Налажена обратная связь"
 }
